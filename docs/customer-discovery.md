@@ -36,6 +36,13 @@
 - **Healthcare** point-app implementers (where many startups cluster).
 - FinOps SaaS players (BlackLine, etc.) for how the up-market buys.
 
+### Friends / sounding boards (near-term)
+- **Shubham, Weber, Ravi** — friends to get input + intros from this week.
+
+### Advisors to court (connector / integration space)
+- Preferably people who know the **connector/integration ecosystem** for architecture + GTM insight:
+  **SAP, Salesforce, Sage, Traverse**. *(Goal: an advisor or two who've built/sold in this space.)*
+
 ## ICP — current view
 - Wine importers/distributors, **~$10–30M revenue, ~dozen employees**, low tech maturity.
 - Two-sided value: **headcount replacement** (ROI) + **owner quality-of-life** (hours back).

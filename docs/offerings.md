@@ -52,6 +52,23 @@ Because automations can *act* (not just report), trust is a feature we sell:
 | Harden & expand | ongoing | More use cases, reliability, parallel-run |
 | Handoff & retainer | ongoing | Client owns the coworker; we maintain & extend |
 
+## Design partner program (now — first cohort)
+
+For the first wine clients we sign as **design partners**, the offer is built to remove friction
+and trade discounted economics for the right to learn and build on their business:
+- **Discounted pricing** because they're helping us develop the product.
+- **We manage their inventory + workflows.** Pitch: "We'll manage all your inventory and the
+  workflows you run today."
+- **Step 1 — understand the business:** we set up the system so it deeply understands their needs
+  (their data, rules, exceptions).
+- **Step 2 — automate, together:** over the following weeks/months we work alongside them to
+  automate their workflows.
+- **Charge only once it's working.** We **defer charging until the product is in place** — they're
+  helping us build it, so we earn the right to bill once value is real.
+
+> Goal: **1–2 design partners signed by end of June.** Our wine-industry contact visiting this
+> weekend is the immediate catalyst. See [`roadmap.md`](roadmap.md) and `decisions.md` D11.
+
 ## Pricing (working model)
 
 - **Initiation / implementation fee** for the build (anchored to the FTE cost it replaces — a
@@ -59,6 +76,7 @@ Because automations can *act* (not just report), trust is a feature we sell:
   priced against the headcount and hours it saves).
 - **Ongoing retainer + licensing** to manage, monitor, and add use cases.
 - Frame value as: replaced headcount *and* reclaimed owner time (quality of life).
+- **Design partners** get a discount on the above and deferred billing (see program above).
 
 ## What makes this defensible
 

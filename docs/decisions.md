@@ -70,6 +70,34 @@ Decision · Revisit-if.
   like glassmorphism); `dev` builds, `ppt` does slides, `design` defines the look.
 - **Revisit if:** A designer/brand agency takes this over, or surfaces diverge enough to split.
 
+### D10 — Engineer hire: full-time graduate engineer (India)
+- **Date:** 2026-06-08 · **Status:** Active
+- **Context:** D7 established we need engineering ownership before production money-movement; we need
+  hands building this week, not just advising.
+- **Decision:** Hire a **full-time graduate engineer based in India** to own the architecture and
+  scope/execute the concrete build for the first deployment. Targeting this hire **this week**;
+  sourcing via warm intros + entrepreneurial-student/grad channels (e.g. **BITS Pilani**).
+- **Revisit if:** Seniority proves insufficient for production trust/reliability bar (D6/D7), in
+  which case add senior/fractional oversight.
+
+### D11 — Design-partner program: discounted + deferred billing
+- **Date:** 2026-06-08 · **Status:** Active
+- **Context:** We need real businesses to build on and learn from before the product is hardened;
+  a wine-industry contact is visiting this weekend to kick this off.
+- **Decision:** Offer the first **wine distributors** a **design-partner deal** — discounted pricing, we set
+  up the system to understand their business, then automate workflows with them over weeks/months,
+  and **defer charging until the product is in place**. Target: **1–2 signed by end of June**.
+- **Revisit if:** Deferred billing strains cash, or partners expect free work indefinitely.
+
+### D12 — Sequencing: harden with partners → sell quietly + raise
+- **Date:** 2026-06-08 · **Status:** Active
+- **Context:** If word spreads early, competitors can copy the wedge; we also need cash to pay
+  engineers + sales reps.
+- **Decision:** Spend ~a couple months getting the product good with design partners, then **stand
+  up sales reps quietly** to other wine companies, **recruit a CTO**, and **pitch accelerators** for
+  funding — roughly in parallel — to fund the team.
+- **Revisit if:** Traction/funding timing shifts, or staying stealth costs more than it protects.
+
 ---
 
 ## Open decisions (not yet made)
