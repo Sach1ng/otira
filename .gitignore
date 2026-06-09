@@ -37,3 +37,6 @@ legal/signed/
 legal/**/*executed*
 finance/*.private.*
 **/*client-data*
+
+# Local Netlify folder
+.netlify
