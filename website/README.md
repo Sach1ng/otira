@@ -26,9 +26,9 @@ or deploy as static hosting.
 - Sections: hero → how it works → use cases → "vs. just using ChatGPT" → trust/security → FAQ → CTA.
 
 ## Deploy
-- **GitHub Pages (preview branch):** push to `website/landing-preview` — workflow
+- **GitHub Pages:** push to `main` (or `website/landing-preview`) — workflow
   `.github/workflows/deploy-website.yml` publishes `website/` to Pages.
-  Live URL: `https://hardiktiwari.github.io/otira/` (after Pages is enabled on the repo).
+  Live URL: `https://sach1ng.github.io/otira/` (after Pages is enabled on the repo).
 - **Static host:** drag-and-drop `website/` or connect the repo to Vercel/Netlify.
 - **Droplet:** copy files behind Caddy/Nginx; point the domain (see `../docs/brand-naming.md`).
 
